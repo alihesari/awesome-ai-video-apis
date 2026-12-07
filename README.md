@@ -112,6 +112,7 @@ Every entry links to the provider's official pricing or API docs page. Prices ch
 - [fal.ai](https://fal.ai/pricing) - Generative media platform with fast image, video and audio model endpoints. Price: video billed per second or per video, for example Kling 2.5 Turbo Pro at $0.07 per second, and images from $0.02 per megapixel.
 - [Fireworks AI](https://fireworks.ai/pricing) - Serverless and dedicated inference for open text, image and audio models.
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers/pricing) - One API routing text to video, image and speech requests to partner providers.
+- [JenVid](https://jenvid.com/pricing) - One prepaid credit balance and HTTP API for image and video models, including Seedance, Kling, Wan and MiniMax, with the exact price shown before each generation. Price: one-time packs from $7 to $70, credits valid 30 days.
 - [Novita AI](https://novita.ai/pricing) - Hosted open models for image, video and speech plus GPU instances.
 - [Replicate](https://replicate.com/pricing) - Runs thousands of community models behind a single API. Price: billed per second of compute, for example Nvidia L40S at $0.000975 per second, with some models billed per output.
 - [Runware](https://runware.ai/pricing) - Single API for image, video and audio generation on its own inference stack.
