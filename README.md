@@ -106,6 +106,7 @@ Every entry links to the provider's official pricing or API docs page. Prices ch
 ## API Aggregators
 
 - [AI/ML API](https://aimlapi.com/ai-ml-api-pricing) - One key for hundreds of text, image, video and audio models.
+- [API.market](https://api.market/category/video) - Marketplace with one API key for text to video, image to video, lipsync and video upscaling models such as Seedance, Wan and OmniHuman. Price: set per listing, for example Wan 2.2 5B Fast at $0.02 per video and Wan2.1 text to video at $0.10 per second.
 - [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/) - Serverless inference for open image, speech and text models on Cloudflare's network.
 - [DeepInfra](https://deepinfra.com/pricing) - Hosted open models for text, image and audio with per-token billing.
 - [Eden AI](https://www.edenai.co/pricing) - Single API that normalizes many vendors for speech, image and video tasks.
