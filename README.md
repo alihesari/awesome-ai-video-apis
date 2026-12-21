@@ -44,6 +44,7 @@ Every entry links to the provider's official pricing or API docs page. Prices ch
 - [Cloudinary](https://cloudinary.com/pricing) - Media storage, transformation and delivery API for images and video. Price: free plan with 25 monthly credits, Plus at $99 per month with 225 credits.
 - [Creatomate](https://creatomate.com/pricing) - Template-based video and image generation API for automation workflows.
 - [JSON2Video](https://json2video.com/pricing/) - Renders video from a JSON description of scenes, text and media. Price: Hobby plan $16.95 per month for up to 50 minutes of rendered output.
+- [Maestro by Ace Data Cloud](https://docs.acedata.cloud/en/guides/maestro/maestro_videos#billing) - Produces narrated, captioned video from a brief and supports revisions by task ID. Price: 0.7 Credits per delivered second, capped at the requested duration.
 - [Mux](https://www.mux.com/pricing) - Video infrastructure API for on-demand and live streaming with analytics. Price: on-demand storage $0.00300 per minute per month and delivery $0.00100 per minute after 100,000 free minutes per month.
 - [Plainly](https://www.plainly.com/pricing) - Renders After Effects templates at scale through an API.
 - [Rendi](https://rendi.dev/pricing) - Runs FFmpeg commands as a hosted API so you do not manage servers. Price: Pro plans from $25 per month, as low as $0.10 per GB processed.
