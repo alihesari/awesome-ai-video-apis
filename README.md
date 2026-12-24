@@ -114,6 +114,7 @@ Every entry links to the provider's official pricing or API docs page. Prices ch
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers/pricing) - One API routing text to video, image and speech requests to partner providers.
 - [Novita AI](https://novita.ai/pricing) - Hosted open models for image, video and speech plus GPU instances.
 - [Replicate](https://replicate.com/pricing) - Runs thousands of community models behind a single API. Price: billed per second of compute, for example Nvidia L40S at $0.000975 per second, with some models billed per output.
+- [MartLLM](https://martllm.com/video-api-pricing) - One key and an MCP server over image, video, speech and music models from many providers, each call quoted at a hard maximum before it runs. Price: from $0.0102 per second of 480p video (Wan 2.2 A14B, read 2026-12-24); credit from $5, failed calls not billed.
 - [Runware](https://runware.ai/pricing) - Single API for image, video and audio generation on its own inference stack.
 - [Segmind](https://www.segmind.com/pricing) - Serverless endpoints and pipelines for image and video models.
 - [SiliconFlow](https://www.siliconflow.com/pricing) - Pay-as-you-go API for open text, image, video and audio models.
