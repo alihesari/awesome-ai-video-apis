@@ -106,6 +106,7 @@ Every entry links to the provider's official pricing or API docs page. Prices ch
 ## API Aggregators
 
 - [AI/ML API](https://aimlapi.com/ai-ml-api-pricing) - One key for hundreds of text, image, video and audio models.
+- [CLōD](https://clod.io/pricing) - One OpenAI-compatible API and remote MCP server for video, image, audio and text models, including Seedance, Kling, Veo and Wan. Price: video billed per second, for example Wan 3.0 480p at $0.044 per second, and FLUX.1 Schnell at $0.003 per 1024x1024 image; pay as you go with top-ups from $5, no subscription.
 - [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/) - Serverless inference for open image, speech and text models on Cloudflare's network.
 - [DeepInfra](https://deepinfra.com/pricing) - Hosted open models for text, image and audio with per-token billing.
 - [Eden AI](https://www.edenai.co/pricing) - Single API that normalizes many vendors for speech, image and video tasks.
